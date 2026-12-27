@@ -1,4 +1,4 @@
-import { HTTP_INTERCEPTORS, HttpClientModule } from '@angular/common/http';
+import { HTTP_INTERCEPTORS, provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
 import { LOCALE_ID, NgModule } from '@angular/core';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { BrowserModule } from '@angular/platform-browser';
@@ -38,67 +38,61 @@ import { LoadingComponent } from './loading/loading.component';
 
 registerLocaleData(fr);
 
-@NgModule({
-  declarations: [
-    AppComponent,
-    AuthenticationComponent,
-    RegistrationComponent,
-    TransactionComponent,
-    MonthPickerComponent,
-    ConfirmDialogComponent,
-    MonthlyBudgetComponent,
-    MonthlyChargeFormDialogComponent,
-    MonthlyIncomeFormDialogComponent,
-    MonthlyBudgetOverviewComponent,
-    ExpenseFormDialogComponent,
-    UserListComponent,
-    EmailConfirmationComponent,
-    DisplayComponent,
-    MonthNavigatorComponent,
-    TransactionChartComponent,
-    TransactionTableComponent,
-    GainFormDialogComponent,
-    LoadingComponent,
-  ],
-  imports: [
-    BrowserModule.withServerTransition({ appId: 'ng-cli-universal' }),
-    BrowserAnimationsModule,
-    HttpClientModule,
-    FormsModule,
-    ReactiveFormsModule,
-    JwtModule.forRoot({
-      config: {
-        tokenGetter: () => localStorage.getItem('jwt'),
-      },
-    }),
-    MaterialModule,
-    MatMomentDateModule,
-    NgChartsModule,
-    AppRoutingModule,
-  ],
-  providers: [
-    {
-      provide: LOCALE_ID,
-      useValue: 'fr-FR',
-    },
-    {
-      provide: MAT_DATE_LOCALE,
-      useValue: 'fr-FR',
-    },
-    {
-      provide: MAT_DATE_FORMATS,
-      useValue: {
-        parse: {
-          dateInput: 'DD/MM/YYYY',
+@NgModule({ declarations: [
+        AppComponent,
+        AuthenticationComponent,
+        RegistrationComponent,
+        TransactionComponent,
+        MonthPickerComponent,
+        ConfirmDialogComponent,
+        MonthlyBudgetComponent,
+        MonthlyChargeFormDialogComponent,
+        MonthlyIncomeFormDialogComponent,
+        MonthlyBudgetOverviewComponent,
+        ExpenseFormDialogComponent,
+        UserListComponent,
+        EmailConfirmationComponent,
+        DisplayComponent,
+        MonthNavigatorComponent,
+        TransactionChartComponent,
+        TransactionTableComponent,
+        GainFormDialogComponent,
+        LoadingComponent,
+    ],
+    bootstrap: [AppComponent], imports: [BrowserModule.withServerTransition({ appId: 'ng-cli-universal' }),
+        BrowserAnimationsModule,
+        FormsModule,
+        ReactiveFormsModule,
+        JwtModule.forRoot({
+            config: {
+                tokenGetter: () => localStorage.getItem('jwt'),
+            },
+        }),
+        MaterialModule,
+        MatMomentDateModule,
+        NgChartsModule,
+        AppRoutingModule], providers: [
+        {
+            provide: LOCALE_ID,
+            useValue: 'fr-FR',
         },
-        display: {
-          dateInput: 'DD/MM/YYYY',
-          monthYearLabel: 'MMMM YYYY',
+        {
+            provide: MAT_DATE_LOCALE,
+            useValue: 'fr-FR',
         },
-      },
-    },
-    { provide: HTTP_INTERCEPTORS, useClass: ApiInterceptor, multi: true },
-  ],
-  bootstrap: [AppComponent],
-})
+        {
+            provide: MAT_DATE_FORMATS,
+            useValue: {
+                parse: {
+                    dateInput: 'DD/MM/YYYY',
+                },
+                display: {
+                    dateInput: 'DD/MM/YYYY',
+                    monthYearLabel: 'MMMM YYYY',
+                },
+            },
+        },
+        { provide: HTTP_INTERCEPTORS, useClass: ApiInterceptor, multi: true },
+        provideHttpClient(withInterceptorsFromDi()),
+    ] })
 export class AppModule {}
