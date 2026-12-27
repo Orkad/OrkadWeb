@@ -10,9 +10,11 @@
 //  you can delete this line and instead use:
 //    `@include mat.legacy-typography-hierarchy(mat.define-legacy-typography-config());`
 @include mat.all-component-typographies();
-@include mat.core();
+@include mat.elevation-classes();
+@include mat.app-background();
 
-@include mat.core-theme($my-theme);
+@include mat.elevation-classes();
+@include mat.app-background();
 @include mat.button-theme($my-theme);
 @include mat.all-component-themes($my-theme);
 
