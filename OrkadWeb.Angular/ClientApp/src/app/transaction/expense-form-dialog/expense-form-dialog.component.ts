@@ -1,10 +1,7 @@
 import { Component, Inject } from '@angular/core';
 import { FormControl, FormGroup, Validators } from '@angular/forms';
-import {
-  MAT_DIALOG_DATA,
-  MatDialogRef,
-} from '@angular/material/dialog';
-import * as moment from 'moment';
+import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog';
+import moment from 'moment';
 import { TransactionService } from 'src/services/transaction.service';
 import { TransactionRow } from 'src/shared/models/transactions/TransactionRow';
 
@@ -41,7 +38,7 @@ export class ExpenseFormDialogComponent {
   constructor(
     public dialogRef: MatDialogRef<ExpenseFormDialogComponent>,
     @Inject(MAT_DIALOG_DATA) protected expense: TransactionRow | null,
-    private transactionService: TransactionService
+    private transactionService: TransactionService,
   ) {
     if (expense) {
       this.date.setValue(moment(expense.date));

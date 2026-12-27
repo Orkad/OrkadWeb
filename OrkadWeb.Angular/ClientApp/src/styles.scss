@@ -9,12 +9,12 @@
 //  If you don't need the default component typographies but still want the hierarchy styles,
 //  you can delete this line and instead use:
 //    `@include mat.legacy-typography-hierarchy(mat.define-legacy-typography-config());`
-@include mat.all-legacy-component-typographies();
-@include mat.legacy-core();
+@include mat.all-component-typographies();
+@include mat.core();
 
-@include mat.legacy-core-theme($my-theme);
-@include mat.legacy-button-theme($my-theme);
-@include mat.all-legacy-component-themes($my-theme);
+@include mat.core-theme($my-theme);
+@include mat.button-theme($my-theme);
+@include mat.all-component-themes($my-theme);
 
 html,
 body {

@@ -6,7 +6,7 @@ import {
   SimpleChanges,
 } from '@angular/core';
 import { ChartConfiguration, ChartOptions, ScatterDataPoint } from 'chart.js';
-import * as moment from 'moment';
+import moment from 'moment';
 import { TransactionRow } from 'src/shared/models/transactions/TransactionRow';
 import 'ts-array-extensions';
 import 'chartjs-adapter-moment';

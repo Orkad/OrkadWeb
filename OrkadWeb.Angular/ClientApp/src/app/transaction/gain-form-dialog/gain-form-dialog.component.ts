@@ -1,10 +1,7 @@
 import { Component, Inject } from '@angular/core';
 import { FormControl, FormGroup, Validators } from '@angular/forms';
-import {
-  MAT_DIALOG_DATA,
-  MatDialogRef,
-} from '@angular/material/dialog';
-import * as moment from 'moment';
+import { MAT_DIALOG_DATA, MatDialogRef } from '@angular/material/dialog';
+import moment from 'moment';
 import {
   AddTransactionGainCommand,
   TransactionClient,
@@ -40,7 +37,7 @@ export class GainFormDialogComponent {
     public dialogRef: MatDialogRef<GainFormDialogComponent>,
     @Inject(MAT_DIALOG_DATA) gain: Gain | null,
     private transactionService: TransactionService,
-    private transactionClient: TransactionClient
+    private transactionClient: TransactionClient,
   ) {
     if (gain) {
       this.formGroup.patchValue({

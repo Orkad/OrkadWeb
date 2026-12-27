@@ -2,7 +2,7 @@ import { Component, Input, ViewChild } from '@angular/core';
 import { FormControl, UntypedFormControl } from '@angular/forms';
 import { MAT_DATE_FORMATS } from '@angular/material/core';
 import { MatDatepicker } from '@angular/material/datepicker';
-import * as moment from 'moment';
+import moment from 'moment';
 import { Moment } from 'moment';
 
 export const MONTH_FORMATS = {

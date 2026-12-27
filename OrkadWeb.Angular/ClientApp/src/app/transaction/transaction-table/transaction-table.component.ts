@@ -11,7 +11,7 @@ import {
 } from '@angular/core';
 import { MatSort } from '@angular/material/sort';
 import { MatTableDataSource } from '@angular/material/table';
-import * as moment from 'moment';
+import moment from 'moment';
 import { ConfirmDialogData } from 'src/app/shared/dialog/confirm-dialog/confirm-dialog.data';
 import { DialogService } from 'src/app/shared/dialog/dialog.service';
 import { TransactionService } from 'src/services/transaction.service';
@@ -42,7 +42,7 @@ export class TransactionTableComponent
   // ### Dependency injection ###
   constructor(
     private transactionService: TransactionService,
-    private dialogService: DialogService
+    private dialogService: DialogService,
   ) {}
 
   // ### Lifecycle hooks ###
