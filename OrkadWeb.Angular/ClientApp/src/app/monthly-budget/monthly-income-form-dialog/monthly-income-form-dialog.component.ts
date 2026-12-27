@@ -4,9 +4,10 @@ import { MatDialogRef, MAT_DIALOG_DATA } from '@angular/material/dialog';
 import { MonthlyIncome } from 'src/shared/models/MonthlyIncome';
 
 @Component({
-  selector: 'app-monthly-income-form-dialog',
-  templateUrl: './monthly-income-form-dialog.component.html',
-  styleUrls: ['./monthly-income-form-dialog.component.scss'],
+    selector: 'app-monthly-income-form-dialog',
+    templateUrl: './monthly-income-form-dialog.component.html',
+    styleUrls: ['./monthly-income-form-dialog.component.scss'],
+    standalone: false
 })
 export class MonthlyIncomeFormDialogComponent {
   formGroup = new FormGroup({

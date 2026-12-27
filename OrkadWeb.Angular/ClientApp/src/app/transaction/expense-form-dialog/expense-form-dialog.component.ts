@@ -6,9 +6,10 @@ import { TransactionService } from 'src/services/transaction.service';
 import { TransactionRow } from 'src/shared/models/transactions/TransactionRow';
 
 @Component({
-  selector: 'app-expense-form-dialog',
-  templateUrl: './expense-form-dialog.component.html',
-  styleUrls: ['./expense-form-dialog.component.scss'],
+    selector: 'app-expense-form-dialog',
+    templateUrl: './expense-form-dialog.component.html',
+    styleUrls: ['./expense-form-dialog.component.scss'],
+    standalone: false
 })
 export class ExpenseFormDialogComponent {
   loading: boolean;

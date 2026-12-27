@@ -4,9 +4,10 @@ import { User } from 'src/shared/models/User';
 import { AuthenticationService } from './authentication.service';
 
 @Component({
-  selector: 'app-authentication',
-  templateUrl: './authentication.component.html',
-  styleUrls: ['./authentication.component.css'],
+    selector: 'app-authentication',
+    templateUrl: './authentication.component.html',
+    styleUrls: ['./authentication.component.css'],
+    standalone: false
 })
 export class AuthenticationComponent implements OnInit {
   loading = false;

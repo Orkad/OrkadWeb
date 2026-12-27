@@ -14,9 +14,10 @@ import { TransactionService } from 'src/services/transaction.service';
 import { TransactionChartPoint } from 'src/shared/models/transactions/TransactionChartPoint';
 
 @Component({
-  selector: 'app-transaction-chart',
-  templateUrl: './transaction-chart.component.html',
-  styleUrls: ['./transaction-chart.component.scss'],
+    selector: 'app-transaction-chart',
+    templateUrl: './transaction-chart.component.html',
+    styleUrls: ['./transaction-chart.component.scss'],
+    standalone: false
 })
 export class TransactionChartComponent implements OnInit, OnChanges {
   @Input() month: Date;

@@ -11,9 +11,10 @@ import { Gain } from 'src/shared/models/transactions/Gain';
 import { TransactionRow } from 'src/shared/models/transactions/TransactionRow';
 
 @Component({
-  selector: 'app-gain-form-dialog',
-  templateUrl: './gain-form-dialog.component.html',
-  styleUrls: ['./gain-form-dialog.component.scss'],
+    selector: 'app-gain-form-dialog',
+    templateUrl: './gain-form-dialog.component.html',
+    styleUrls: ['./gain-form-dialog.component.scss'],
+    standalone: false
 })
 export class GainFormDialogComponent {
   transactionId: number | null;

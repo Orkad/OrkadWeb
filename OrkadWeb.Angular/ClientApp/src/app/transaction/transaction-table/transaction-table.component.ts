@@ -21,9 +21,10 @@ import { GainFormDialogComponent } from '../gain-form-dialog/gain-form-dialog.co
 import { Gain } from 'src/shared/models/transactions/Gain';
 
 @Component({
-  selector: 'app-transaction-table',
-  templateUrl: './transaction-table.component.html',
-  styleUrls: ['./transaction-table.component.scss'],
+    selector: 'app-transaction-table',
+    templateUrl: './transaction-table.component.html',
+    styleUrls: ['./transaction-table.component.scss'],
+    standalone: false
 })
 export class TransactionTableComponent
   implements OnInit, AfterViewInit, OnChanges

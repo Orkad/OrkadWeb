@@ -4,9 +4,10 @@ import { MonthlyCharge } from 'src/shared/models/MonthlyCharge';
 import { MonthlyIncome } from 'src/shared/models/MonthlyIncome';
 
 @Component({
-  selector: 'app-monthly-budget-overview[charges][incomes]', // charges & incomes required
-  templateUrl: './monthly-budget-overview.component.html',
-  styleUrls: ['./monthly-budget-overview.component.scss'],
+    selector: 'app-monthly-budget-overview[charges][incomes]', // charges & incomes required
+    templateUrl: './monthly-budget-overview.component.html',
+    styleUrls: ['./monthly-budget-overview.component.scss'],
+    standalone: false
 })
 export class MonthlyBudgetOverviewComponent {
   @Input() charges: MonthlyCharge[];

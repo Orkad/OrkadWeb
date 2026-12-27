@@ -4,9 +4,10 @@ import moment from 'moment';
 import { Moment } from 'moment';
 
 @Component({
-  selector: 'app-month-navigator',
-  templateUrl: './month-navigator.component.html',
-  styleUrls: ['./month-navigator.component.scss'],
+    selector: 'app-month-navigator',
+    templateUrl: './month-navigator.component.html',
+    styleUrls: ['./month-navigator.component.scss'],
+    standalone: false
 })
 export class MonthNavigatorComponent {
   @Input() control = new FormControl<Moment>(moment());

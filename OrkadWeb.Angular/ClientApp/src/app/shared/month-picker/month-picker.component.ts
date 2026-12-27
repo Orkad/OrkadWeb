@@ -18,10 +18,11 @@ export const MONTH_FORMATS = {
 };
 
 @Component({
-  selector: 'app-month-picker',
-  templateUrl: './month-picker.component.html',
-  styleUrls: ['./month-picker.component.css'],
-  providers: [{ provide: MAT_DATE_FORMATS, useValue: MONTH_FORMATS }],
+    selector: 'app-month-picker',
+    templateUrl: './month-picker.component.html',
+    styleUrls: ['./month-picker.component.css'],
+    providers: [{ provide: MAT_DATE_FORMATS, useValue: MONTH_FORMATS }],
+    standalone: false
 })
 export class MonthPickerComponent {
   @Input() control = new FormControl<Moment>(moment());

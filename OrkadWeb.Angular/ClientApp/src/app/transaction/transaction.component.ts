@@ -4,9 +4,10 @@ import moment from 'moment';
 import { Moment } from 'moment';
 
 @Component({
-  selector: 'app-transaction',
-  templateUrl: './transaction.component.html',
-  styleUrls: ['./transaction.component.scss'],
+    selector: 'app-transaction',
+    templateUrl: './transaction.component.html',
+    styleUrls: ['./transaction.component.scss'],
+    standalone: false
 })
 export class TransactionComponent {
   currentMonth = moment();

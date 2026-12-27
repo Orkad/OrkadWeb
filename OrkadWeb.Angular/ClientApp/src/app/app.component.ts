@@ -6,9 +6,10 @@ import { AuthenticationService } from './authentication/authentication.service';
 import { HealthService } from 'src/services/health.service';
 
 @Component({
-  selector: 'app-root',
-  styleUrls: ['./app.component.css'],
-  templateUrl: './app.component.html',
+    selector: 'app-root',
+    styleUrls: ['./app.component.css'],
+    templateUrl: './app.component.html',
+    standalone: false
 })
 export class AppComponent implements OnInit {
   constructor(

@@ -9,9 +9,10 @@ import { MonthlyChargeFormDialogComponent } from './monthly-charge-form-dialog/m
 import { MonthlyIncomeFormDialogComponent } from './monthly-income-form-dialog/monthly-income-form-dialog.component';
 
 @Component({
-  selector: 'app-monthly-budget',
-  templateUrl: './monthly-budget.component.html',
-  styleUrls: ['./monthly-budget.component.scss'],
+    selector: 'app-monthly-budget',
+    templateUrl: './monthly-budget.component.html',
+    styleUrls: ['./monthly-budget.component.scss'],
+    standalone: false
 })
 export class MonthlyBudgetComponent implements OnInit {
   constructor(

@@ -16,9 +16,10 @@ import { RegistrationForm } from './registration.form';
 import { AuthClient, RegisterCommand } from 'src/app/web-api-client';
 
 @Component({
-  selector: 'app-registration',
-  templateUrl: './registration.component.html',
-  styleUrls: ['./registration.component.css'],
+    selector: 'app-registration',
+    templateUrl: './registration.component.html',
+    styleUrls: ['./registration.component.css'],
+    standalone: false
 })
 export class RegistrationComponent implements OnInit {
   formGroup: FormGroup<RegistrationForm>;

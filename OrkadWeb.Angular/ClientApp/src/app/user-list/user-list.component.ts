@@ -5,8 +5,9 @@ import { AuthenticationService } from '../authentication/authentication.service'
 import { UserItem } from './user-item.model';
 
 @Component({
-  templateUrl: './user-list.component.html',
-  styleUrls: ['./user-list.component.scss'],
+    templateUrl: './user-list.component.html',
+    styleUrls: ['./user-list.component.scss'],
+    standalone: false
 })
 export class UserListComponent implements OnInit {
   constructor(

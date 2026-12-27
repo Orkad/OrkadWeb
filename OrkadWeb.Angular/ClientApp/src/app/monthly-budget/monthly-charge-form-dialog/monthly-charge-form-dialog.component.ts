@@ -4,9 +4,10 @@ import { MatDialogRef, MAT_DIALOG_DATA } from '@angular/material/dialog';
 import { MonthlyCharge } from 'src/shared/models/MonthlyCharge';
 
 @Component({
-  selector: 'app-monthly-charge-form-dialog',
-  templateUrl: './monthly-charge-form-dialog.component.html',
-  styleUrls: ['./monthly-charge-form-dialog.component.scss'],
+    selector: 'app-monthly-charge-form-dialog',
+    templateUrl: './monthly-charge-form-dialog.component.html',
+    styleUrls: ['./monthly-charge-form-dialog.component.scss'],
+    standalone: false
 })
 export class MonthlyChargeFormDialogComponent {
   formGroup = new FormGroup({
