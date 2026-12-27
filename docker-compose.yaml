@@ -1,5 +1,3 @@
-version: "3"
-
 services:
   db:
     image: mysql:latest
@@ -11,6 +9,8 @@ services:
     environment:
       MYSQL_DATABASE: orkadweb
       MYSQL_ROOT_PASSWORD: production
+    volumes:
+      - "C:/Mysql:/var/lib/mysql"
 
   rabbitmq:
     container_name: "OrkadWeb.RabbitMQ"
@@ -19,7 +19,7 @@ services:
       - "5672:5672"
       - "15672:15672"
     healthcheck:
-      test: [ "CMD", "rabbitmqctl", "status" ]
+      test: ["CMD", "rabbitmqctl", "status"]
       interval: 5s
       timeout: 10s
       retries: 10
