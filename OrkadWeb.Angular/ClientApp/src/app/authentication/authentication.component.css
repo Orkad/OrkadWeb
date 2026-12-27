@@ -4,12 +4,12 @@
   gap: 8px;
 }
 
-.mat-card {
+.mat-mdc-card {
   width: 300px;
   height: fit-content;
 }
 
-.mat-form-field {
+.mat-mdc-form-field {
   width: 100%;
 }
 
@@ -24,9 +24,9 @@ body {
   justify-content: center;
 }
 
-.mat-flat-button,
-.mat-stroked-button,
-.mat-button {
+.mat-mdc-unelevated-button,
+.mat-mdc-outlined-button,
+.mat-mdc-button {
   margin-top: 8px;
   width: 100%;
 }

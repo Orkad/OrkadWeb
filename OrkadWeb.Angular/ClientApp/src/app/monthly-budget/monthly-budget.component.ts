@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { FormControl, FormGroup, Validators } from '@angular/forms';
-import { MatLegacyTableDataSource as MatTableDataSource } from '@angular/material/legacy-table';
+import { MatTableDataSource } from '@angular/material/table';
 import { MonthlyTransactionService } from 'src/services/monthly-transaction.service';
 import { MonthlyCharge } from 'src/shared/models/MonthlyCharge';
 import { MonthlyIncome } from 'src/shared/models/MonthlyIncome';
