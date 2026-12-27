@@ -2,18 +2,16 @@ using FluentMigrator.Runner;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.FileProviders;
 using Microsoft.Extensions.Hosting;
-using MySql.Data.MySqlClient;
 using OrkadWeb.Angular.Config;
 using OrkadWeb.Angular.Hubs;
 using OrkadWeb.Angular.Models;
 using OrkadWeb.Application;
 using OrkadWeb.Application.Users;
 using OrkadWeb.Infrastructure;
-using OrkadWeb.Infrastructure.Extensions;
 using OrkadWeb.Infrastructure.Injection;
-using System;
-using System.Transactions;
+using System.IO;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -58,7 +56,21 @@ if (prod)
     app.UseHsts();
     app.UseHttpsRedirection();
 }
-app.UseStaticFiles();
+var angularPath = Path.Combine(
+    app.Environment.WebRootPath,
+    "browser");
+
+var angularFileProvider = new PhysicalFileProvider(angularPath);
+
+app.UseDefaultFiles(new DefaultFilesOptions
+{
+    FileProvider = angularFileProvider
+});
+
+app.UseStaticFiles(new StaticFileOptions
+{
+    FileProvider = angularFileProvider
+});
 app.UseRouting();
 
 if (dev)
@@ -82,7 +94,7 @@ app.MapFallbackToFile("index.html");
 // DATABASE MIGRATION
 using (var scope = app.Services.CreateScope())
 {
-    scope.ServiceProvider.GetService<IMigrationRunner>().MigrateUp();
+    scope.ServiceProvider.GetRequiredService<IMigrationRunner>().MigrateUp();
 }
 
-app.Run();
+await app.RunAsync();
