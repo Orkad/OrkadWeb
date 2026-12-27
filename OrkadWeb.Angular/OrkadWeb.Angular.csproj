@@ -17,8 +17,8 @@
 		<PackageReference Include="Microsoft.AspNetCore.Authentication.Google" Version="10.0.7" />
 		<PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.7" />
 		<PackageReference Include="Microsoft.AspNetCore.SpaProxy" Version="10.0.7" />
-		<PackageReference Include="NSwag.AspNetCore" Version="14.7.1" />
-		<PackageReference Include="NSwag.MSBuild" Version="14.7.1">
+		<PackageReference Include="NSwag.AspNetCore" Version="14.8.0" />
+		<PackageReference Include="NSwag.MSBuild" Version="14.8.0">
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
