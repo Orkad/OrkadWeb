@@ -23,6 +23,7 @@
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
+		<PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
 		<PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.16" />
 		<PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
 		<PackageReference Include="NFluent" Version="3.1.0" />
@@ -31,6 +32,7 @@
 		<PackageReference Include="Reqnroll.Microsoft.Extensions.DependencyInjection" Version="3.3.4" />
 		<PackageReference Include="Reqnroll.MSTest" Version="3.3.4" />
 		<PackageReference Include="System.Data.SQLite.Core" Version="1.0.119" />
+		<PackageReference Include="YamlDotNet" Version="18.1.2" />
 	</ItemGroup>
 
 	<ItemGroup>
